@@ -35,8 +35,8 @@ Full reference: [free temporary email API docs](https://quickinbox.net/api-docs)
 
 ## Framework examples
 
-- [playwright-email-testing-example](https://github.com/ahmed0105275975-hue/playwright-email-testing-example)
-- [cypress-email-testing-example](https://github.com/ahmed0105275975-hue/cypress-email-testing-example)
+- [playwright-email-testing-example](https://github.com/quickinbox/playwright-email-testing-example)
+- [cypress-email-testing-example](https://github.com/quickinbox/cypress-email-testing-example)
 - Guide: [Test email addresses for developers and QA](https://quickinbox.net/blog/test-email-addresses-for-developers)
 
 ## License
