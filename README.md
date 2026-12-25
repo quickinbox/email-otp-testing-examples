@@ -1,6 +1,6 @@
 # Email OTP testing examples (Node, Python, curl)
 
-Small, copy-paste scripts that **create a disposable inbox, wait for a verification email, and pull out the one-time code (OTP) and links**. Use them in end-to-end tests, CI jobs, QA scripts, or to check your own signup emails by hand.
+Small, copy-paste scripts that **create a real test inbox, wait for a verification email, and pull out the one-time code (OTP) and links**. Use them in end-to-end tests, CI jobs, QA scripts, or to check your own signup emails by hand.
 
 They use the free [QuickInbox](https://quickinbox.net) email API: no signup, no API key, no dependencies beyond the standard library.
 
